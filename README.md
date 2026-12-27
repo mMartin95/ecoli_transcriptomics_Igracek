@@ -1,4 +1,4 @@
-# Transcriptomic analyses of E. coli strains repeatedly exposed to zinc (ZnO, ZnONPs) and strains with withdrawal after twentieth subculture.
+# Transcriptomic analyses of *E. coli* strains repeatedly exposed to zinc (ZnO, ZnONPs) and strains with withdrawal after twentieth subculture.
 
 Variant validation and structural variation (SV) pipeline revealed specific mutations in coding and intergenic regions for *Escherichia coli* strains subjected to long-term sub-inhibitory zinc stress up to the 40th subculture (ZnO40, ZnONPs40) and  withdrawal lineages (ZnO20+20, ZnONPs20+20) in comparison to untreated control sample (C40):
 
